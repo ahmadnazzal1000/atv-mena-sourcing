@@ -1,0 +1,16 @@
+{
+  "name": "atv-mena-sourcing",
+  "version": "1.0.0",
+  "description": "ATV MENA startup sourcing pipeline",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@vercel/node": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

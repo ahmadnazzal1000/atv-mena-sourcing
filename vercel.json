@@ -1,0 +1,13 @@
+{
+  "crons": [
+    {
+      "path": "/api/source",
+      "schedule": "0 7 * * 1"
+    }
+  ],
+  "functions": {
+    "api/source.ts": {
+      "maxDuration": 60
+    }
+  }
+}
